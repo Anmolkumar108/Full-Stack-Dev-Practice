@@ -1,0 +1,85 @@
+1️⃣ What is Python?
+
+• Python is a High-Level, Interpreted Programming Language.
+
+2️⃣ Where is Python used?
+
+• Key Fields: Web Development, Data Science, Artificial Intelligence (AI), Machine Learning (ML), Automation, and Software/Game Development.
+• Top Companies Using Python: YouTube, Instagram, Netflix, and Spotify rely on Python for their core systems.
+
+3️⃣ Who developed Python?
+
+• Creator: Guido van Rossum
+• When: February 1991
+• Where: Netherlands
+
+4️⃣ Why is Python called a high-level programming language?
+
+• Human-Friendly Syntax: Its code looks very close to plain English, making it super easy to read and write.
+• Hides Hardware Complexity: Programmers don't need to worry about complex computer hardware details like memory management or CPU operations.
+
+5️⃣ What does it mean that Python is an interpreted language? (Python interpreted language kya hoti hai?)
+
+• Line-by-Line Execution: An interpreter reads and runs the code line-by-line at runtime, instead of compiling the entire code into machine language all at once beforehand.
+
+6️⃣ Why do we need to use Python?
+
+• ✍️ Easy to Write: Simple, short syntax with fewer symbols.
+• 📖 Easy to Read: Clean, English-like code structure.
+• 🧠 Easy to Understand: Beginner-friendly logic.
+• 🌐 Large Ecosystem: Massive collection of ready-to-use libraries and community support.
+
+# ======================================================================================
+# 7️⃣  WHAT IS THE DIFFERENCE BETWEEN A COMPILER AND AN INTERPRETER?
+# ======================================================================================
+#
+# +-------------+-----------------------------------+----------------------------------+
+# |   FEATURE   |             COMPILER              |           INTERPRETER            |
+# +-------------+-----------------------------------+----------------------------------+
+# | Execution   | Translates the entire code        | Translates and runs code         |
+# |             | all at once.                      | line-by-line.                    |
+# +-------------+-----------------------------------+----------------------------------+
+# | Speed       | Execution is faster.              | Execution is comparatively       |
+# |             |                                   | slower.                          |
+# +-------------+-----------------------------------+----------------------------------+
+# | Errors      | Shows all errors together         | Stops immediately at the line    |
+# |             | at the end.                       | where an error occurs.           |
+# +-------------+-----------------------------------+----------------------------------+
+# | Examples    | C, C++                            | Python, JavaScript               |
+# +-------------+-----------------------------------+----------------------------------+
+
+
+8️⃣ What are comments in Python?
+
+• Meaning: Comments are explanatory notes written inside the code to make it easier for humans to understand.
+• Execution: The Python interpreter completely ignores comments (they are not executed).
+
+# ======================================================================================
+# 9️⃣  HOW TO WRITE SINGLE-LINE AND MULTI-LINE COMMENTS?
+# ======================================================================================
+#
+# +------------------------------------------------------------------------------------+
+# | 1. SINGLE-LINE COMMENT                                                             |
+# |    -> Written by adding a '#' (hash) symbol at the beginning of the line.          |
+# +------------------------------------------------------------------------------------+
+
+# This is a single-line comment
+
+
+# +------------------------------------------------------------------------------------+
+# | 2. MULTI-LINE COMMENT                                                              |
+# |    -> Written inside triple quotes (''' or """).                                    |
+# +------------------------------------------------------------------------------------+
+
+"""
+This is a multi-line
+comment in Python
+"""
+
+
+🔟 What is the use of print() and input()?
+
+• 📤 print(): Used to display messages, values, or output on the screen.
+	• Example: print("Hello")
+• 📥 input(): Used to take data or input from the user via the keyboard.
+	• Example: name = input("Enter your name: ")
