@@ -41,3 +41,41 @@
 # ======================================================================================
 # 📌 Question In Variables?
 # ======================================================================================
+
+# Q1. Student Result Calculator ?
+# name = input("Enter your name: ")
+# sub1 = int(input("Enter marks for subject 1: "))
+# sub2 = int(input("Enter marks for subject 2: "))
+# sub3 = int(input("Enter marks for subject 3: "))
+# sub4 = int(input("Enter marks for subject 4: "))
+# total_marks = sub1 + sub2 + sub3 + sub4
+# print("====================================")
+# print(f"Hello {name}, 👋")
+# print(f"Your total marks are: {total_marks}")
+# print("====================================")
+
+
+# Q2. Employee Salary Calculator ?
+emp_name = input("Enter employee Name: ")
+emp_id = input("Enter employee ID: ")
+basic_salary = float(input("Enter basic salary: "))
+hra = basic_salary * 0.20
+da = basic_salary * 0.15
+tax = basic_salary * 0.10
+
+Total_Allowance = hra + da
+Gross_Salary = basic_salary + Total_Allowance - tax
+Tax_Amount = tax
+net_salary = Gross_Salary - Tax_Amount
+print("====================================")
+print(f"Employee Name: {emp_name}")
+print(f"Employee ID: {emp_id}")
+print(f"Basic Salary: ₹{basic_salary}")
+print(f"HRA: ₹{hra}")
+print(f"DA: ₹{da}")
+print(f"Tax: ₹{tax}")
+print(f"Total Allowance: ₹{Total_Allowance}")
+print(f"Net Salary: ₹{net_salary}")
+print(f"Gross Salary: ₹{Gross_Salary}")
+print("====================================")
+
