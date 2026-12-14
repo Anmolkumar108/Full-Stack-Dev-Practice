@@ -1,0 +1,96 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║                  💻 INTRODUCTION TO PROGRAMMING LANGUAGE                     ║
+║                                                                              ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+  Author : Anmol Kumar
+
+================================================================================
+  1. PROGRAMMING LANGUAGE?
+================================================================================
+
+  • It is a source of communication between a Computer and a Person.
+
+  💡 Simple Explanation:
+     Just like we use Hindi or English to talk to each other, we use a 
+     Programming Language to give instructions to a computer and get our 
+     work done.
+
+
+================================================================================
+  2. HOW MANY TYPES OF PROGRAMMING LANGUAGE?
+================================================================================
+
+  • There are Total 2 types of programming language:
+      1. Low-Level Language
+      2. High-Level Language
+
+  ------------------------------------------------------------------------------
+  🔹 (1) LOW-LEVEL LANGUAGE
+  ------------------------------------------------------------------------------
+  • Hardware Oriented (Keyboard, Mouse, Monitor, Printer).
+  • It is used to give instructions directly to hardware.
+
+  💡 Simple Explanation:
+     This language talks directly to computer parts (hardware). It runs very 
+     fast, but it is hard for humans to read and write.
+
+  ------------------------------------------------------------------------------
+  🔹 (2) HIGH-LEVEL LANGUAGE
+  ------------------------------------------------------------------------------
+  • Software Oriented (Python, C, C++, Java, etc.).
+  • Used for: Software development, Web development, AI tools, Robotics, 
+              and Applications.
+
+  💡 Simple Explanation:
+     This language uses simple English-like words. It is easy for humans to 
+     learn, write, and build real-world apps and software.
+
+
+================================================================================
+  3. TOTAL TYPES OF HIGH-LEVEL LANGUAGE?
+================================================================================
+
+  • Total 3 Types:
+      1. Compiled Language
+      2. Interpreted Language
+      3. Hybrid Language
+
+  ------------------------------------------------------------------------------
+  ⚙️ (1) COMPILED LANGUAGE
+  ------------------------------------------------------------------------------
+  • Run entire block of code at once.
+  • Takes less time to run.
+  • Examples: Java, C, C++
+
+  💡 Simple Explanation:
+     A compiler checks and translates the whole program in one go before 
+     running it, which makes the execution super fast.
+
+  ------------------------------------------------------------------------------
+  ⚡ (2) INTERPRETED LANGUAGE
+  ------------------------------------------------------------------------------
+  • Run code line by line.
+  • Takes more time than the compiler.
+  • Examples: Python, etc.
+
+  💡 Simple Explanation:
+     An interpreter reads and runs one line at a time. If there is an error, 
+     it stops right on that line, making it very easy to test and debug.
+
+  ------------------------------------------------------------------------------
+  🔄 (3) HYBRID LANGUAGE
+  ------------------------------------------------------------------------------
+  • Combination of both languages (Compiled + Interpreted).
+  • Examples: JavaScript
+
+  💡 Simple Explanation:
+     It uses the power of both compilation and interpretation so that code 
+     runs fast as well as works smoothly across different devices.
+
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                        🚀 KEEP CODING & KEEP LEARNING!                       ║
+╚══════════════════════════════════════════════════════════════════════════════╝
